@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Preserve the small site-specific styles from original pages */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.faq-item {
+  transition: all 0.3s ease;
+}
+.faq-item.active {
+  background-color: #f3f3f5;
+}
+
+/* preserve selection rules referenced by original pages when body has those classes */
+::selection { }
